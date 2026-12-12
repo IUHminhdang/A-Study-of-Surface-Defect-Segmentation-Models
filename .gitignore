@@ -42,3 +42,4 @@ results/figures/*
 .DS_Store
 Thumbs.db
 .vscode/
+request.txt
